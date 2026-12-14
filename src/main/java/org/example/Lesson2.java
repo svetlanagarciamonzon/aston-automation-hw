@@ -8,6 +8,7 @@ public class Lesson2 {
         compareNumbers();
         System.out.println(checkSumFrom10To20(0, 10));
         checkNumber(0);
+        System.out.println(isNegative(-170));
     }
 
     public static void printThreeWords() {
@@ -49,6 +50,10 @@ public class Lesson2 {
         if (number >= 0) {
             System.out.println("Число " + number + " положительное");
         } else System.out.println("Число " + number + " отрицательное");
+    }
+
+    public static boolean isNegative(int number) {
+        return number < 0;
     }
 }
 
