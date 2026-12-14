@@ -1,5 +1,8 @@
 package org.example;
 
+import java.util.Arrays;
+
+
 public class Lesson2 {
     public static void main(String[] args) {
         printThreeWords();
@@ -11,6 +14,24 @@ public class Lesson2 {
         System.out.println(isNegative(-170));
         printString("Hola", 5);
         System.out.println(isLeap(2061));
+
+        int[] mas = new int[10];
+        for (int i = 0; i < mas.length; i++) {
+            mas[i] = (int) (Math.random() * 2);
+        }
+        System.out.println(Arrays.toString(mas));
+
+        for (int i = 0; i < mas.length; i++) {
+            switch (mas[i]) {
+                case 0:
+                    mas[i] = 1;
+                    break;
+                case 1:
+                    mas[i] = 0;
+                    break;
+            }
+        }
+        System.out.println(Arrays.toString(mas));
     }
 
     public static void printThreeWords() {
@@ -67,6 +88,7 @@ public class Lesson2 {
     public static boolean isLeap(int year) {
         return year % 4 == 0 && year % 100 != 0 || year % 400 == 0;
     }
+
 }
 
 
