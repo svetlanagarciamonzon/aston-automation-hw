@@ -5,16 +5,20 @@ import java.util.Arrays;
 
 public class Lesson2 {
     public static void main(String[] args) {
+        // --- Задания 1–4: вывод в консоль ---
         printThreeWords();
         checkSumSign();
         printColor();
         compareNumbers();
+
+        // --- Задания 5–9: методы с параметрами и возвратом значений ---
         System.out.println(checkSumFrom10To20(0, 10));
         checkNumber(0);
         System.out.println(isNegative(-170));
         printString("Hola", 5);
         System.out.println(isLeap(2061));
 
+        // --- Задание 10: массив из 0 и 1, инверсия ---
         int[] mas = new int[10];
         for (int i = 0; i < mas.length; i++) {
             mas[i] = (int) (Math.random() * 2);
@@ -32,6 +36,22 @@ public class Lesson2 {
             }
         }
         System.out.println(Arrays.toString(mas));
+
+        // --- Задание 11: массив длиной 100 ---
+        int[] array = new int[100];
+        for (int i = 0; i < array.length; i++) {
+            array[i] = i + 1;
+        }
+        System.out.println(Arrays.toString(array));
+
+        // --- Задание 12: массив [ 1, 5, 3, 2, 11, 4, 5, 2, 4, 8, 9, 1 ] ---
+        int[] arr = {1, 5, 3, 2, 11, 4, 5, 2, 4, 8, 9, 1};
+        for (int i = 0; i < arr.length; i++) {
+            if (arr[i] < 6) {
+                arr[i] *= 2;
+            }
+        }
+        System.out.println(Arrays.toString(arr));
     }
 
     public static void printThreeWords() {
