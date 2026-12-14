@@ -1,6 +1,7 @@
 package org.example;
 
 import java.util.Arrays;
+import java.util.Random;
 
 
 public class Lesson2 {
@@ -52,6 +53,26 @@ public class Lesson2 {
             }
         }
         System.out.println(Arrays.toString(arr));
+
+        // --- Задание 13: квадратный двумерный целочисленный массив ---
+        int[][] dimarr = new int[5][5];
+        Random rand = new Random();
+
+        for (int i = 0; i < dimarr.length; i++) {
+            for (int j = 0; j < dimarr[i].length; j++) {
+                dimarr[i][j] = rand.nextInt(10);
+            }
+        }
+        System.out.println(Arrays.deepToString(dimarr));
+
+        for (int i = 0; i < dimarr.length; i++) {
+            for (int j = 0; j < dimarr[i].length; j++) {
+                if (i == j || j == dimarr[i].length - 1 - i) {
+                    dimarr[i][j] = 1;
+                }
+            }
+        }
+        System.out.println(Arrays.deepToString(dimarr));
     }
 
     public static void printThreeWords() {
