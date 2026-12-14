@@ -5,6 +5,7 @@ public class Lesson2 {
         printThreeWords();
         checkSumSign();
         printColor();
+        compareNumbers();
     }
 
     public static void printThreeWords() {
@@ -28,6 +29,14 @@ public class Lesson2 {
         } else if (value > 0 && value <= 100) {
             System.out.println("Желтый");
         } else System.out.println("Зеленый");
+    }
+
+    public static void compareNumbers(){
+        int a = 0;
+        int b = 0;
+        if(a >= b){
+            System.out.println("a >= b");
+        } else System.out.println("a < b");
     }
 }
 
