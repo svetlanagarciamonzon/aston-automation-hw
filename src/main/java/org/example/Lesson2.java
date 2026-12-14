@@ -10,6 +10,7 @@ public class Lesson2 {
         checkNumber(0);
         System.out.println(isNegative(-170));
         printString("Hola", 5);
+        System.out.println(isLeap(2061));
     }
 
     public static void printThreeWords() {
@@ -61,6 +62,10 @@ public class Lesson2 {
         for (int i = 0; i < num; i++) {
             System.out.println(line);
         }
+    }
+
+    public static boolean isLeap(int year) {
+        return year % 4 == 0 && year % 100 != 0 || year % 400 == 0;
     }
 }
 
