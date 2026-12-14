@@ -9,6 +9,7 @@ public class Lesson2 {
         System.out.println(checkSumFrom10To20(0, 10));
         checkNumber(0);
         System.out.println(isNegative(-170));
+        printString("Hola", 5);
     }
 
     public static void printThreeWords() {
@@ -54,6 +55,12 @@ public class Lesson2 {
 
     public static boolean isNegative(int number) {
         return number < 0;
+    }
+
+    public static void printString(String line, int num) {
+        for (int i = 0; i < num; i++) {
+            System.out.println(line);
+        }
     }
 }
 
