@@ -7,6 +7,7 @@ public class Lesson2 {
         printColor();
         compareNumbers();
         System.out.println(checkSumFrom10To20(0, 10));
+        checkNumber(0);
     }
 
     public static void printThreeWords() {
@@ -42,6 +43,12 @@ public class Lesson2 {
 
     public static boolean checkSumFrom10To20(int a, int b) {
         return a + b >= 10 && a + b <= 20;
+    }
+
+    public static void checkNumber(int number) {
+        if (number >= 0) {
+            System.out.println("Число " + number + " положительное");
+        } else System.out.println("Число " + number + " отрицательное");
     }
 }
 
