@@ -73,6 +73,9 @@ public class Lesson2 {
             }
         }
         System.out.println(Arrays.deepToString(dimarr));
+
+        // --- Задание 14: вывод массива через метод и заданные параметры ---
+        System.out.println(Arrays.toString(createArray(6, 8)));
     }
 
     public static void printThreeWords() {
@@ -128,6 +131,12 @@ public class Lesson2 {
 
     public static boolean isLeap(int year) {
         return year % 4 == 0 && year % 100 != 0 || year % 400 == 0;
+    }
+
+    public static int[] createArray(int len, int initialValue) {
+        int[] mass = new int[len];
+        Arrays.fill(mass, initialValue);
+        return mass;
     }
 
 }
