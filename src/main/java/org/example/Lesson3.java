@@ -11,6 +11,22 @@ public class Lesson3 {
         for (Product p : productsArray) {
             p.printInfo();
         }
+
+        Park dreamIsland = new Park("Dream Island", "Moscow", 1500.0, true);
+        Park.Attraction rollerCoaster = dreamIsland.new Attraction("Roller Coaster", "10:00-20:00", 5, 600.0);
+        Park.Attraction ferrisWheel = dreamIsland.new Attraction("Ferris Wheel", "11:00-21:00", 15, 400.0);
+
+        Park lunaPark = new Park("Luna Park", "St. Petersburg", 800.0, false);
+        Park.Attraction flyBird = lunaPark.new Attraction("FlyBird", "12:00-18:00", 4, 300.0);
+
+        dreamIsland.infoPark();
+        lunaPark.infoPark();
+        rollerCoaster.infoAttraction();
+        ferrisWheel.infoAttraction();
+        flyBird.infoAttraction();
+
+
     }
+
 
 }
