@@ -19,61 +19,17 @@ public class Lesson2 {
         printString("Hola", 5);
         System.out.println(isLeap(2061));
 
-        // --- Задание 10: массив из 0 и 1, инверсия ---
-        int[] mas = new int[10];
-        for (int i = 0; i < mas.length; i++) {
-            mas[i] = (int) (Math.random() * 2);
-        }
-        System.out.println(Arrays.toString(mas));
+        // --- Задание 10: метод с массивом из 0 и 1, инверсия ---
+        invertArray(10);
 
-        for (int i = 0; i < mas.length; i++) {
-            switch (mas[i]) {
-                case 0:
-                    mas[i] = 1;
-                    break;
-                case 1:
-                    mas[i] = 0;
-                    break;
-            }
-        }
-        System.out.println(Arrays.toString(mas));
+        // --- Задание 11: метод с массивом длиной 100 ---
+        fillArray100();
 
-        // --- Задание 11: массив длиной 100 ---
-        int[] array = new int[100];
-        for (int i = 0; i < array.length; i++) {
-            array[i] = i + 1;
-        }
-        System.out.println(Arrays.toString(array));
+        // --- Задание 12: метод с массивом [ 1, 5, 3, 2, 11, 4, 5, 2, 4, 8, 9, 1 ] ---
+        multiplyArray6();
 
-        // --- Задание 12: массив [ 1, 5, 3, 2, 11, 4, 5, 2, 4, 8, 9, 1 ] ---
-        int[] arr = {1, 5, 3, 2, 11, 4, 5, 2, 4, 8, 9, 1};
-        for (int i = 0; i < arr.length; i++) {
-            if (arr[i] < 6) {
-                arr[i] *= 2;
-            }
-        }
-        System.out.println(Arrays.toString(arr));
-
-        // --- Задание 13: квадратный двумерный целочисленный массив ---
-        int[][] dimarr = new int[5][5];
-        Random rand = new Random();
-
-        for (int i = 0; i < dimarr.length; i++) {
-            for (int j = 0; j < dimarr[i].length; j++) {
-                dimarr[i][j] = rand.nextInt(10);
-            }
-        }
-        System.out.println(Arrays.deepToString(dimarr));
-
-        for (int i = 0; i < dimarr.length; i++) {
-            for (int j = 0; j < dimarr[i].length; j++) {
-                if (i == j || j == dimarr[i].length - 1 - i) {
-                    dimarr[i][j] = 1;
-                }
-            }
-        }
-        System.out.println(Arrays.deepToString(dimarr));
-
+        // --- Задание 13: метод с квадратным двумерныим целочисленным массивом ---
+        dimArray(5);
         // --- Задание 14: вывод массива через метод и заданные параметры ---
         System.out.println(Arrays.toString(createArray(6, 8)));
     }
@@ -131,6 +87,58 @@ public class Lesson2 {
 
     public static boolean isLeap(int year) {
         return year % 4 == 0 && year % 100 != 0 || year % 400 == 0;
+    }
+
+    public static void invertArray(int len) {
+        int[] mas = new int[len];
+        for (int i = 0; i < mas.length; i++) {
+            mas[i] = (int) (Math.random() * 2);
+        }
+        System.out.println(Arrays.toString(mas));
+
+        for (int i = 0; i < mas.length; i++) {
+            mas[i] = mas[i] == 0 ? 1 : 0;
+        }
+        System.out.println(Arrays.toString(mas));
+    }
+
+    public static void fillArray100() {
+        int[] array = new int[100];
+        for (int i = 0; i < array.length; i++) {
+            array[i] = i + 1;
+        }
+        System.out.println(Arrays.toString(array));
+    }
+
+    public static void multiplyArray6() {
+        int[] arr = {1, 5, 3, 2, 11, 4, 5, 2, 4, 8, 9, 1};
+        for (int i = 0; i < arr.length; i++) {
+            if (arr[i] < 6) {
+                arr[i] *= 2;
+            }
+        }
+        System.out.println(Arrays.toString(arr));
+    }
+
+    public static void dimArray(int len) {
+        int[][] dimarr = new int[len][len];
+        Random rand = new Random();
+
+        for (int i = 0; i < dimarr.length; i++) {
+            for (int j = 0; j < dimarr[i].length; j++) {
+                dimarr[i][j] = rand.nextInt(10);
+            }
+        }
+        System.out.println(Arrays.deepToString(dimarr));
+
+        for (int i = 0; i < dimarr.length; i++) {
+            for (int j = 0; j < dimarr[i].length; j++) {
+                if (i == j || j == dimarr[i].length - 1 - i) {
+                    dimarr[i][j] = 1;
+                }
+            }
+        }
+        System.out.println(Arrays.deepToString(dimarr));
     }
 
     public static int[] createArray(int len, int initialValue) {
