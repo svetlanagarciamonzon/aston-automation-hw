@@ -15,5 +15,27 @@ public class AnimalApp {
         System.out.println("Animals: " + Animal.countAnimal +
                 " , cats: " + Cat.countCats +
                 " , dogs: " + Dog.countDogs);
+
+        Cat[] massCat = {new Cat("Barsik"), new Cat("Simba"), new Cat("Miayo"), new Cat("Kisylya")};
+        Bowl bowl = new Bowl(30);
+
+        for (Cat kis : massCat) {
+            kis.eat(bowl, 10);
+            kis.catFed();
+        }
+
+        bowl.addFood(10);
+
+        for (Cat kis : massCat) {
+            if (!kis.isWellFed()) {
+                kis.eat(bowl, 10);
+                kis.catFed();
+            }
+        }
+        massCat[1].eat(bowl, 5);
+
+        System.out.println("Animals: " + Animal.countAnimal +
+                " , cats: " + Cat.countCats +
+                " , dogs: " + Dog.countDogs);
     }
 }
