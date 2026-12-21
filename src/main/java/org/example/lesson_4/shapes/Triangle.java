@@ -16,7 +16,7 @@ public class Triangle implements Shape {
 
     @Override
     public double calculateArea() {
-        return 0.5 * a * h;
+        return calculateArea(a, b, c);
     }
 
     @Override

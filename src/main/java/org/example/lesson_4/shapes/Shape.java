@@ -17,6 +17,18 @@ public interface Shape {
         return sum;
     }
 
+    default double calculateArea(double... sides){
+        if (sides.length != 3) {
+            return 0;
+        }
+        double p = calculatePerimeter(sides)/2;
+        double p1 = 1;
+        for (int i = 0; i < sides.length; i++) {
+            p1 *= p - sides[i];
+        }
+        return Math.sqrt(p*p1);
+    }
+
     default void printInfo() {
         System.out.println("The area is " + calculateArea());
         System.out.println("The perimeter is " + calculatePerimeter());
